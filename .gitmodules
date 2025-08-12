@@ -1,0 +1,3 @@
+[submodule "MIMS/mims-launcher"]
+	path = MIMS/mims-launcher
+	url = git@github.com:MIMS-Software/admin-portal-microservice.git
